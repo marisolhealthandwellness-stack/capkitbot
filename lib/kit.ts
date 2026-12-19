@@ -7,6 +7,7 @@ const KIT_API = "https://api.kit.com/v4";
 
 export const KIT_TAG_SUBSCRIBER = "capkitbot-subscriber";
 export const KIT_TAG_CANCELED = "capkitbot-canceled";
+export const KIT_TAG_TRIAL_EXPIRED = "capkitbot-trial-expired";
 
 // Tag ids are stable; cache per server instance to avoid a lookup every call.
 const tagIdCache = new Map<string, number>();
